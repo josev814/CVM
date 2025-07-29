@@ -1,0 +1,773 @@
+0000.001 (0) Opened log file at time: Thu, 03 Jul 2025 07:54:29 +0000 on https://clearviewmemorials.com
+0000.004 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.6 WP: 6.8.1 PHP: 7.4.33 (cgi-fcgi, Linux info 3.0 #1337 SMP Tue Jan 01 00:00:00 CEST 2000 all GNU/Linux) MySQL: 10.6.15-MariaDB-1:10.6.15+maria~deb11-log (max packet size=67108864) WPLANG: en_US Server: Apache safe_mode: 0 max_execution_time: 900 memory_limit: 1024M (used: 67.6M | 70M) multisite: N openssl: OpenSSL 1.1.1w  11 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.006 (0) Free space on disk containing Updraft's temporary directory: 992835.2 MB
+0000.009 (0) Tasks: Backup files: 1 (schedule: daily) Backup DB:  (schedule: daily)
+0000.010 (0) Processed schedules. Combining jobs from identical schedules. Tasks now: Backup files: 1 Backup DB: 1
+0000.135 (0) Requesting semaphore lock (fd) (apparently via scheduler: last_scheduled_action_called_at=1751443365, seconds_ago=85904)
+0000.141 (0) Set semaphore last lock (fd) time to 2025-07-03 07:54:29
+0000.143 (0) Semaphore lock (fd) complete
+0000.151 (0) Backup run: resumption=0, nonce=87cc8e81ebf7, file_nonce=87cc8e81ebf7 begun at=1751529269 (0s ago), job type=backup
+0000.156 (0) Scheduling a resumption (1) after 300 seconds (1751529569) in case this run gets aborted
+0000.202 (0) Checking if we have a zip executable available
+0000.204 (0) Testing: /usr/bin/zip
+0000.237 (0) Output: zip warning: binziptest/test.zip not found or empty
+0000.239 (0) Output: adding: binziptest/subdir1/	(in=0) (out=0) (stored 0%)
+0000.241 (0) Output: adding: binziptest/subdir1/subdir2/	(in=0) (out=0) (stored 0%)
+0000.242 (0) Output: adding: binziptest/subdir1/subdir2/test.html	(in=131) (out=107) (deflated 18%)
+0000.244 (0) Output: total bytes=131, compressed=107 -> 18% savings
+0000.254 (0) Output: adding: binziptest/subdir1/subdir2/test2.html	(in=138) (out=113) (deflated 18%)
+0000.259 (0) Output: total bytes=269, compressed=220 -> 18% savings
+0000.325 (0) Working binary zip found: /usr/bin/zip
+0000.330 (0) Zip engine: found/will use a binary zip: /usr/bin/zip
+0000.332 (0) Creation of backups of directories: beginning
+0000.339 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0021.021 (0) Total entities for the zip file: 1781 directories, 12850 files (0 skipped as non-modified), 182.1 MB
+0021.025 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0021.079 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: size is now: 0.40 MB
+0021.085 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 100 files added (on-disk size: 410.5 KB)
+0021.088 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 200 files added (on-disk size: 410.5 KB)
+0021.091 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 300 files added (on-disk size: 410.5 KB)
+0021.094 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 400 files added (on-disk size: 410.5 KB)
+0021.098 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 500 files added (on-disk size: 410.5 KB)
+0021.101 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 600 files added (on-disk size: 410.5 KB)
+0021.104 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 700 files added (on-disk size: 410.5 KB)
+0021.107 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 800 files added (on-disk size: 410.5 KB)
+0021.110 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 900 files added (on-disk size: 410.5 KB)
+0021.114 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 1000 files added (on-disk size: 410.5 KB)
+0021.115 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (24.7 MB, 12850 files batched, 1001 (1002) added so far); re-opening (prior size: 410.5 KB)
+0027.063 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: size is now: 11.70 MB
+0027.069 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 1100 files added (on-disk size: 12006.2 KB)
+0027.072 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 1200 files added (on-disk size: 12006.2 KB)
+0027.076 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 1300 files added (on-disk size: 12006.2 KB)
+0027.079 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 1400 files added (on-disk size: 12006.2 KB)
+0027.082 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 1500 files added (on-disk size: 12006.2 KB)
+0027.086 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 1600 files added (on-disk size: 12006.2 KB)
+0027.089 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 1700 files added (on-disk size: 12006.2 KB)
+0027.093 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 1800 files added (on-disk size: 12006.2 KB)
+0027.096 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 1900 files added (on-disk size: 12006.2 KB)
+0027.100 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 2000 files added (on-disk size: 12006.2 KB)
+0027.102 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (10.6 MB, 12850 files batched, 1001 (2003) added so far); re-opening (prior size: 12006.2 KB)
+0031.800 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: size is now: 15.90 MB
+0031.805 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 2100 files added (on-disk size: 16230.6 KB)
+0031.808 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 2200 files added (on-disk size: 16230.6 KB)
+0031.811 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 2300 files added (on-disk size: 16230.6 KB)
+0031.814 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 2400 files added (on-disk size: 16230.6 KB)
+0031.817 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 2500 files added (on-disk size: 16230.6 KB)
+0031.820 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 2600 files added (on-disk size: 16230.6 KB)
+0031.823 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 2700 files added (on-disk size: 16230.6 KB)
+0031.826 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 2800 files added (on-disk size: 16230.6 KB)
+0031.829 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 2900 files added (on-disk size: 16230.6 KB)
+0031.831 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25.5 MB, 12850 files batched, 987 (2990) added so far); re-opening (prior size: 16230.6 KB)
+0043.051 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: size is now: 27.30 MB
+0043.057 (0) A useful amount of data was added after this amount of zip processing: 11.7 s (normalised: 11.4 s, rate: 2240.6 KB/s)
+0043.060 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 3000 files added (on-disk size: 27955 KB)
+0043.062 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 3100 files added (on-disk size: 27955 KB)
+0043.064 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 3200 files added (on-disk size: 27955 KB)
+0043.067 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 3300 files added (on-disk size: 27955 KB)
+0043.070 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 3400 files added (on-disk size: 27955 KB)
+0043.073 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 3500 files added (on-disk size: 27955 KB)
+0043.076 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 3600 files added (on-disk size: 27955 KB)
+0043.079 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 3700 files added (on-disk size: 27955 KB)
+0043.082 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 3800 files added (on-disk size: 27955 KB)
+0043.085 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 3900 files added (on-disk size: 27955 KB)
+0043.088 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (15.1 MB, 12850 files batched, 1001 (3991) added so far); re-opening (prior size: 27955 KB)
+0055.508 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: size is now: 37.50 MB
+0055.512 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 4000 files added (on-disk size: 38422.6 KB)
+0055.515 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 4100 files added (on-disk size: 38422.6 KB)
+0055.518 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 4200 files added (on-disk size: 38422.6 KB)
+0055.520 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 4300 files added (on-disk size: 38422.6 KB)
+0055.523 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 4400 files added (on-disk size: 38422.6 KB)
+0055.525 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 4500 files added (on-disk size: 38422.6 KB)
+0055.527 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 4600 files added (on-disk size: 38422.6 KB)
+0055.530 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 4700 files added (on-disk size: 38422.6 KB)
+0055.533 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 4800 files added (on-disk size: 38422.6 KB)
+0055.535 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 4900 files added (on-disk size: 38422.6 KB)
+0055.537 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (6.8 MB, 12850 files batched, 1001 (4992) added so far); re-opening (prior size: 38422.6 KB)
+0060.973 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 5000 files added (on-disk size: 41398 KB)
+0060.977 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 5100 files added (on-disk size: 41398 KB)
+0060.980 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 5200 files added (on-disk size: 41398 KB)
+0060.983 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 5300 files added (on-disk size: 41398 KB)
+0060.987 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 5400 files added (on-disk size: 41398 KB)
+0060.990 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 5500 files added (on-disk size: 41398 KB)
+0060.993 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 5600 files added (on-disk size: 41398 KB)
+0060.996 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 5700 files added (on-disk size: 41398 KB)
+0060.999 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 5800 files added (on-disk size: 41398 KB)
+0061.002 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 5900 files added (on-disk size: 41398 KB)
+0061.006 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (22.1 MB, 12850 files batched, 1001 (5993) added so far); re-opening (prior size: 41398 KB)
+0066.875 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 6000 files added (on-disk size: 48084.5 KB)
+0066.878 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 6100 files added (on-disk size: 48084.5 KB)
+0066.881 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 6200 files added (on-disk size: 48084.5 KB)
+0066.884 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 6300 files added (on-disk size: 48084.5 KB)
+0066.887 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 6400 files added (on-disk size: 48084.5 KB)
+0066.890 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 6500 files added (on-disk size: 48084.5 KB)
+0066.894 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 6600 files added (on-disk size: 48084.5 KB)
+0066.897 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 6700 files added (on-disk size: 48084.5 KB)
+0066.900 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 6800 files added (on-disk size: 48084.5 KB)
+0066.903 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 6900 files added (on-disk size: 48084.5 KB)
+0066.905 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (15.8 MB, 12850 files batched, 1001 (6994) added so far); re-opening (prior size: 48084.5 KB)
+0072.669 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 7000 files added (on-disk size: 54460.6 KB)
+0072.672 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 7100 files added (on-disk size: 54460.6 KB)
+0072.674 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 7200 files added (on-disk size: 54460.6 KB)
+0072.677 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 7300 files added (on-disk size: 54460.6 KB)
+0072.680 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 7400 files added (on-disk size: 54460.6 KB)
+0072.682 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 7500 files added (on-disk size: 54460.6 KB)
+0072.685 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 7600 files added (on-disk size: 54460.6 KB)
+0072.687 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 7700 files added (on-disk size: 54460.6 KB)
+0072.690 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 7800 files added (on-disk size: 54460.6 KB)
+0072.693 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 7900 files added (on-disk size: 54460.6 KB)
+0072.695 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (11.1 MB, 12850 files batched, 1001 (7995) added so far); re-opening (prior size: 54460.6 KB)
+0078.631 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 8000 files added (on-disk size: 58859.8 KB)
+0078.634 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 8100 files added (on-disk size: 58859.8 KB)
+0078.637 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 8200 files added (on-disk size: 58859.8 KB)
+0078.640 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 8300 files added (on-disk size: 58859.8 KB)
+0078.644 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 8400 files added (on-disk size: 58859.8 KB)
+0078.647 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 8500 files added (on-disk size: 58859.8 KB)
+0078.650 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 8600 files added (on-disk size: 58859.8 KB)
+0078.653 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 8700 files added (on-disk size: 58859.8 KB)
+0078.656 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 8800 files added (on-disk size: 58859.8 KB)
+0078.659 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 8900 files added (on-disk size: 58859.8 KB)
+0078.662 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (2.8 MB, 12850 files batched, 1001 (8996) added so far); re-opening (prior size: 58859.8 KB)
+0082.015 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 9000 files added (on-disk size: 59885.3 KB)
+0082.017 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 9100 files added (on-disk size: 59885.3 KB)
+0082.020 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 9200 files added (on-disk size: 59885.3 KB)
+0082.022 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 9300 files added (on-disk size: 59885.3 KB)
+0082.025 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 9400 files added (on-disk size: 59885.3 KB)
+0082.028 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 9500 files added (on-disk size: 59885.3 KB)
+0082.031 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 9600 files added (on-disk size: 59885.3 KB)
+0082.034 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 9700 files added (on-disk size: 59885.3 KB)
+0082.037 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 9800 files added (on-disk size: 59885.3 KB)
+0082.039 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 9900 files added (on-disk size: 59885.3 KB)
+0082.042 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (3.7 MB, 12850 files batched, 1001 (9997) added so far); re-opening (prior size: 59885.3 KB)
+0085.574 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 10000 files added (on-disk size: 61071.5 KB)
+0085.577 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 10100 files added (on-disk size: 61071.5 KB)
+0085.580 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 10200 files added (on-disk size: 61071.5 KB)
+0085.584 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 10300 files added (on-disk size: 61071.5 KB)
+0085.587 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 10400 files added (on-disk size: 61071.5 KB)
+0085.591 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 10500 files added (on-disk size: 61071.5 KB)
+0085.594 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 10600 files added (on-disk size: 61071.5 KB)
+0085.597 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 10700 files added (on-disk size: 61071.5 KB)
+0085.600 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 10800 files added (on-disk size: 61071.5 KB)
+0085.603 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 10900 files added (on-disk size: 61071.5 KB)
+0085.606 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (7.2 MB, 12850 files batched, 1001 (10998) added so far); re-opening (prior size: 61071.5 KB)
+0090.222 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 11000 files added (on-disk size: 63817.8 KB)
+0090.225 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 11100 files added (on-disk size: 63817.8 KB)
+0090.227 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 11200 files added (on-disk size: 63817.8 KB)
+0090.230 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 11300 files added (on-disk size: 63817.8 KB)
+0090.233 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 11400 files added (on-disk size: 63817.8 KB)
+0090.236 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 11500 files added (on-disk size: 63817.8 KB)
+0090.239 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 11600 files added (on-disk size: 63817.8 KB)
+0090.241 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 11700 files added (on-disk size: 63817.8 KB)
+0090.244 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 11800 files added (on-disk size: 63817.8 KB)
+0090.246 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 11900 files added (on-disk size: 63817.8 KB)
+0090.249 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (20.3 MB, 12850 files batched, 1001 (11999) added so far); re-opening (prior size: 63817.8 KB)
+0096.271 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 12000 files added (on-disk size: 74169.4 KB)
+0096.273 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 12100 files added (on-disk size: 74169.4 KB)
+0096.276 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 12200 files added (on-disk size: 74169.4 KB)
+0096.279 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 12300 files added (on-disk size: 74169.4 KB)
+0096.282 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 12400 files added (on-disk size: 74169.4 KB)
+0096.284 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 12500 files added (on-disk size: 74169.4 KB)
+0096.287 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 12600 files added (on-disk size: 74169.4 KB)
+0096.290 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 12700 files added (on-disk size: 74169.4 KB)
+0096.293 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.tmp: 12800 files added (on-disk size: 74169.4 KB)
+0110.722 (0) Creating zip file manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.list-temp.tmp)
+0110.782 (0) Successfully created zip file manifest (size: 1178542)
+0111.441 (0) Created plugins zip (0) - 79023.1 KB in 111.1 s (711.3 KB/s) (sha1: 26e6255243bd2f231b0cba3cacb5e90b9e1d6a67, sha256: 05f7ec5f982f2e3ce8694ba09e7b1e8e5546b3a7cccfa9cf61bf28a444eb6778)
+0111.455 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0111.456 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-da5542ebb4b1aa32e660f0e586c00459)
+0112.785 (0) Google Drive: quota usage: used=1466282.4 MB, total=2097152 MB, available=630869.6 MB
+0112.787 (0) Google Drive: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip: Attempting to upload to Google Drive (into folder id: 1jDG7DogKTiX0V52eklBKMoyzCHIKw5-c)
+0113.397 (0) Googledrive chunked upload: 1.3 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 74.5 / 92)
+0113.592 (0) Googledrive chunked upload: 3.9 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 74.6 / 92)
+0113.797 (0) Googledrive chunked upload: 9.1 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 74.6 / 92)
+0114.085 (0) Googledrive chunked upload: 19.4 % uploaded (15728640 - increasing chunk size to 16384 KB - memory usage: 74.6 / 92)
+0114.375 (0) Googledrive chunked upload: 40.2 % uploaded (32505856 - increasing chunk size to 32768 KB - memory usage: 74.6 / 92)
+0115.054 (0) Googledrive chunked upload: 81.6 % uploaded (66060288 - increasing chunk size to 65536 KB - memory usage: 74.6 / 92)
+0116.720 (0) Googledrive chunked upload: 100 % uploaded (66060288)
+0116.725 (0) Google Drive: OK: Archive backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip uploaded in 3.94 seconds
+0116.726 (0) Recording as successfully uploaded: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip
+0116.729 (0) Deleting local file: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip: OK
+0116.736 (0) Beginning creation of dump of themes (split every: 400 MB)
+0121.049 (0) Total entities for the zip file: 124 directories, 772 files (0 skipped as non-modified), 41.1 MB
+0121.051 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0121.074 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.tmp: size is now: 0.00 MB
+0121.079 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.tmp: 100 files added (on-disk size: 25.8 KB)
+0121.082 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.tmp: 200 files added (on-disk size: 25.8 KB)
+0121.086 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.tmp: 300 files added (on-disk size: 25.8 KB)
+0121.089 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25.2 MB, 772 files batched, 366 (367) added so far); re-opening (prior size: 25.8 KB)
+0123.375 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.tmp: size is now: 22.20 MB
+0123.380 (0) A useful amount of data was added after this amount of zip processing: 3 s (normalised: 3 s, rate: 8619.3 KB/s)
+0123.383 (0) Performance is good - will increase the amount of data we attempt to batch (time=2.9929258823395, normalised_time=2.9700856670492, max_time=123.38040399551, data points known=1, old_max_bytes=26214400, new_max_bytes=209715200)
+0123.387 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.tmp: 400 files added (on-disk size: 22697.2 KB)
+0123.390 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.tmp: 500 files added (on-disk size: 22697.2 KB)
+0123.394 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.tmp: 600 files added (on-disk size: 22697.2 KB)
+0123.397 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.tmp: 700 files added (on-disk size: 22697.2 KB)
+0126.640 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.tmp: size is now: 37.00 MB
+0126.653 (0) Creating zip file manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.list-temp.tmp)
+0126.660 (0) Successfully created zip file manifest (size: 55104)
+0126.966 (0) Created themes zip (0) - 37919.2 KB in 10.2 s (3707.9 KB/s) (sha1: 97804a2595c08657587c6832856b1164cf4755f7, sha256: e60c7c54e0aee52a3cb37d4c4cc46293de4f57687a51377ceb969e508eceeffe)
+0126.972 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0126.973 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-da5542ebb4b1aa32e660f0e586c00459)
+0127.178 (0) Google Drive: quota usage: used=1466359.6 MB, total=2097152 MB, available=630792.4 MB
+0127.180 (0) Google Drive: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip: Attempting to upload to Google Drive (into folder id: 1jDG7DogKTiX0V52eklBKMoyzCHIKw5-c)
+0127.802 (0) Googledrive chunked upload: 2.7 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 72.6 / 92)
+0127.997 (0) Googledrive chunked upload: 8.1 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 72.6 / 92)
+0128.223 (0) Googledrive chunked upload: 18.9 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 72.6 / 92)
+0128.496 (0) Googledrive chunked upload: 40.5 % uploaded (15728640 - increasing chunk size to 16384 KB - memory usage: 72.6 / 92)
+0128.765 (0) Googledrive chunked upload: 83.7 % uploaded (32505856 - increasing chunk size to 32768 KB - memory usage: 72.6 / 92)
+0129.922 (0) Googledrive chunked upload: 100 % uploaded (32505856)
+0129.928 (0) Google Drive: OK: Archive backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip uploaded in 2.75 seconds
+0129.930 (0) Recording as successfully uploaded: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip
+0129.933 (0) Deleting local file: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip: OK
+0129.939 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots
+0129.940 (0) Looking for candidates to backup in: /homepages/40/d940559763/htdocs/clickandbuilds/ClearviewMemorials/wp-content/uploads
+0129.942 (0) finding files: 2022: adding to list (1)
+0129.943 (0) finding files: revslider: adding to list (2)
+0129.945 (0) finding files: 2016: adding to list (3)
+0129.946 (0) finding files: 2017: adding to list (4)
+0129.948 (0) finding files: yellow-pencil: adding to list (5)
+0129.949 (0) finding files: 2023: adding to list (6)
+0129.951 (0) finding files: wpforms: adding to list (7)
+0129.952 (0) finding files: 2024: adding to list (8)
+0129.954 (0) finding files: 2025: adding to list (9)
+0129.955 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0138.587 (0) Total entities for the zip file: 643 directories, 5352 files (0 skipped as non-modified), 554.5 MB
+0138.589 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 2.0 seconds have passed since the last write (0.2 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0138.613 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: size is now: 0.30 MB
+0138.619 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 100 files added (on-disk size: 297.5 KB)
+0138.622 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 200 files added (on-disk size: 297.5 KB)
+0138.625 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 300 files added (on-disk size: 297.5 KB)
+0138.628 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 400 files added (on-disk size: 297.5 KB)
+0138.630 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 500 files added (on-disk size: 297.5 KB)
+0138.633 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 600 files added (on-disk size: 297.5 KB)
+0138.636 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 700 files added (on-disk size: 297.5 KB)
+0138.639 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 800 files added (on-disk size: 297.5 KB)
+0138.642 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 900 files added (on-disk size: 297.5 KB)
+0138.645 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 1000 files added (on-disk size: 297.5 KB)
+0138.646 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (42.4 MB, 5352 files batched, 1001 (1002) added so far); re-opening (prior size: 297.5 KB)
+0144.579 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: size is now: 42.90 MB
+0144.585 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 1100 files added (on-disk size: 43960.7 KB)
+0144.588 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 1200 files added (on-disk size: 43960.7 KB)
+0144.591 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 1300 files added (on-disk size: 43960.7 KB)
+0144.594 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 1400 files added (on-disk size: 43960.7 KB)
+0144.597 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 1500 files added (on-disk size: 43960.7 KB)
+0144.600 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 1600 files added (on-disk size: 43960.7 KB)
+0144.603 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 1700 files added (on-disk size: 43960.7 KB)
+0144.606 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 1800 files added (on-disk size: 43960.7 KB)
+0144.609 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 1900 files added (on-disk size: 43960.7 KB)
+0144.611 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 2000 files added (on-disk size: 43960.7 KB)
+0144.613 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (27.8 MB, 5352 files batched, 1001 (2003) added so far); re-opening (prior size: 43960.7 KB)
+0150.323 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: size is now: 71.00 MB
+0150.328 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 2100 files added (on-disk size: 72680.7 KB)
+0150.331 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 2200 files added (on-disk size: 72680.7 KB)
+0150.334 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 2300 files added (on-disk size: 72680.7 KB)
+0150.337 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 2400 files added (on-disk size: 72680.7 KB)
+0150.340 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 2500 files added (on-disk size: 72680.7 KB)
+0150.342 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 2600 files added (on-disk size: 72680.7 KB)
+0150.345 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 2700 files added (on-disk size: 72680.7 KB)
+0150.347 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 2800 files added (on-disk size: 72680.7 KB)
+0150.350 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 2900 files added (on-disk size: 72680.7 KB)
+0150.352 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 3000 files added (on-disk size: 72680.7 KB)
+0150.354 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (90.8 MB, 5352 files batched, 1001 (3004) added so far); re-opening (prior size: 72680.7 KB)
+0155.770 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: size is now: 162.10 MB
+0155.776 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 3100 files added (on-disk size: 165953.6 KB)
+0155.779 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 3200 files added (on-disk size: 165953.6 KB)
+0155.782 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 3300 files added (on-disk size: 165953.6 KB)
+0155.785 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 3400 files added (on-disk size: 165953.6 KB)
+0155.789 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 3500 files added (on-disk size: 165953.6 KB)
+0155.792 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 3600 files added (on-disk size: 165953.6 KB)
+0155.795 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 3700 files added (on-disk size: 165953.6 KB)
+0155.798 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 3800 files added (on-disk size: 165953.6 KB)
+0155.801 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 3900 files added (on-disk size: 165953.6 KB)
+0155.804 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 4000 files added (on-disk size: 165953.6 KB)
+0155.806 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (82.1 MB, 5352 files batched, 1001 (4005) added so far); re-opening (prior size: 165953.6 KB)
+0162.988 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: size is now: 244.40 MB
+0162.994 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 4100 files added (on-disk size: 250309.8 KB)
+0162.996 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 4200 files added (on-disk size: 250309.8 KB)
+0162.999 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 4300 files added (on-disk size: 250309.8 KB)
+0163.002 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 4400 files added (on-disk size: 250309.8 KB)
+0163.004 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 4500 files added (on-disk size: 250309.8 KB)
+0163.007 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 4600 files added (on-disk size: 250309.8 KB)
+0163.009 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: 4700 files added (on-disk size: 250309.8 KB)
+0163.011 (0) Adding batch to zip file (UpdraftPlus_BinZip): possibly approaching split limit (141.4 MB, 701 (4706) files added so far); last ratio: 1; re-opening (prior size: 250309.8 KB)
+0181.132 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.tmp: size is now: 386.00 MB
+0181.138 (0) Zip size is at/near split limit (386 MB / 400 MB) - bumping index (from: 0)
+0184.096 (0) Creating zip file manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.list-temp.tmp)
+0184.114 (0) Successfully created zip file manifest (size: 365537)
+0184.120 (0) Created uploads zip (0) - 395300.4 KB in 51.2 s (7723.3 KB/s) (checksums: sha1: 16169c39c439d712d237d2c9f41f1b0ad8742720, sha256: 1ee3c6469eed504a7df53c98bb49d88173f994bb9f502d0bc72858e1fc2742c0)
+0184.131 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0184.132 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-da5542ebb4b1aa32e660f0e586c00459)
+0184.362 (0) Google Drive: quota usage: used=1466396.6 MB, total=2097152 MB, available=630755.4 MB
+0184.365 (0) Google Drive: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip: Attempting to upload to Google Drive (into folder id: 1jDG7DogKTiX0V52eklBKMoyzCHIKw5-c)
+0185.037 (0) Googledrive chunked upload: 0.3 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 75 / 92)
+0185.261 (0) Googledrive chunked upload: 0.8 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 75 / 92)
+0185.466 (0) Googledrive chunked upload: 1.8 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 75 / 92)
+0185.708 (0) Googledrive chunked upload: 3.9 % uploaded (15728640 - increasing chunk size to 16384 KB - memory usage: 75 / 92)
+0186.060 (0) Googledrive chunked upload: 8 % uploaded (32505856 - increasing chunk size to 32768 KB - memory usage: 75 / 92)
+0186.540 (0) Googledrive chunked upload: 16.3 % uploaded (66060288 - increasing chunk size to 65536 KB - memory usage: 75 / 92)
+0187.545 (0) Googledrive chunked upload: 32.9 % uploaded (133169152)
+0188.468 (0) Googledrive chunked upload: 49.5 % uploaded (200278016)
+0189.578 (0) Googledrive chunked upload: 66.1 % uploaded (267386880)
+0190.206 (0) Googledrive chunked upload: 82.6 % uploaded (334495744)
+0190.824 (0) Googledrive chunked upload: 99.2 % uploaded (401604608)
+0192.722 (0) Googledrive chunked upload: 100 % uploaded (401604608)
+0192.728 (0) Google Drive: OK: Archive backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip uploaded in 8.36 seconds
+0192.729 (0) Recording as successfully uploaded: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip
+0192.734 (0) Deleting local file: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip: OK
+0192.739 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 2.0 seconds have passed since the last write (0.3 MB, 1 (4707) files added so far); re-opening (prior size: 0 KB)
+0192.787 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip.tmp: size is now: 0.30 MB
+0192.797 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip.tmp: 4800 files added (on-disk size: 300.7 KB)
+0192.800 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip.tmp: 4900 files added (on-disk size: 300.7 KB)
+0192.803 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip.tmp: 5000 files added (on-disk size: 300.7 KB)
+0192.806 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip.tmp: 5100 files added (on-disk size: 300.7 KB)
+0192.808 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip.tmp: 5200 files added (on-disk size: 300.7 KB)
+0192.811 (0) Zip: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip.tmp: 5300 files added (on-disk size: 300.7 KB)
+0199.271 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip.tmp: size is now: 168.20 MB
+0199.279 (0) Creating zip file manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip.list-temp.tmp)
+0199.284 (0) Successfully created zip file manifest (size: 34175)
+0200.565 (0) Created uploads zip (1) - 172280.7 KB in 16.4 s (10478 KB/s) (sha1: 73f216a7715bdb98de647ed701e397d7ad1a1b3d, sha256: 4392699e0c22d77d175f7e147d9dfd055f7fb2cdbc881900cc61ba6d5eff780d)
+0200.572 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0200.573 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-da5542ebb4b1aa32e660f0e586c00459)
+0200.987 (0) Google Drive: quota usage: used=1466782.7 MB, total=2097152 MB, available=630369.3 MB
+0200.990 (0) Google Drive: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip: Attempting to upload to Google Drive (into folder id: 1jDG7DogKTiX0V52eklBKMoyzCHIKw5-c)
+0201.652 (0) Googledrive chunked upload: 0.6 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 72.6 / 92)
+0201.840 (0) Googledrive chunked upload: 1.8 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 72.7 / 92)
+0202.074 (0) Googledrive chunked upload: 4.2 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 72.7 / 92)
+0202.317 (0) Googledrive chunked upload: 8.9 % uploaded (15728640 - increasing chunk size to 16384 KB - memory usage: 72.7 / 92)
+0202.640 (0) Googledrive chunked upload: 18.4 % uploaded (32505856 - increasing chunk size to 32768 KB - memory usage: 72.7 / 92)
+0203.204 (0) Googledrive chunked upload: 37.4 % uploaded (66060288 - increasing chunk size to 65536 KB - memory usage: 72.7 / 92)
+0203.911 (0) Googledrive chunked upload: 75.5 % uploaded (133169152)
+0205.554 (0) Googledrive chunked upload: 100 % uploaded (133169152)
+0205.559 (0) Google Drive: OK: Archive backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip uploaded in 4.57 seconds
+0205.561 (0) Recording as successfully uploaded: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip
+0205.564 (0) Deleting local file: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip: OK
+0205.570 (0) Beginning creation of dump of mu-plugins (split every: 400 MB)
+0205.574 (0) Total entities for the zip file: 1 directories, 1 files (0 skipped as non-modified), 0 MB
+0205.594 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-mu-plugins.zip.tmp: size is now: 0.00 MB
+0205.599 (0) Creating zip file manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-mu-plugins.zip.list-temp.tmp)
+0205.601 (0) Successfully created zip file manifest (size: 67)
+0205.608 (0) Created mu-plugins zip (0) - 1.1 KB in 0 s (31.7 KB/s) (sha1: 5f2341adaf019f0556b22d9a90546975db1293bc, sha256: f82e542362ee9778e3a482de2288a0f2b2e593891c7fd6022d3eb6bf25395c82)
+0205.614 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0205.615 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-da5542ebb4b1aa32e660f0e586c00459)
+0205.834 (0) Google Drive: quota usage: used=1466782.7 MB, total=2097152 MB, available=630369.3 MB
+0205.836 (0) Google Drive: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-mu-plugins.zip: Attempting to upload to Google Drive (into folder id: 1jDG7DogKTiX0V52eklBKMoyzCHIKw5-c)
+0207.184 (0) Googledrive chunked upload: 100 % uploaded
+0207.190 (0) Google Drive: OK: Archive backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-mu-plugins.zip uploaded in 1.35 seconds
+0207.192 (0) Recording as successfully uploaded: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-mu-plugins.zip
+0207.204 (0) Deleting local file: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-mu-plugins.zip: OK
+0207.212 (0) Beginning backup of other directories found in the content directory (index: 0)
+0207.213 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0207.215 (0) Looking for candidates to backup in: /homepages/40/d940559763/htdocs/clickandbuilds/ClearviewMemorials/wp-content
+0207.217 (0) finding files: index.php: adding to list (1)
+0207.219 (0) finding files: plugins: skipping: this is the plugins directory
+0207.221 (0) finding files: themes: skipping: this is the themes directory
+0207.223 (0) finding files: php.ini: adding to list (2)
+0207.225 (0) finding files: mu-plugins: skipping: this is the mu-plugins directory
+0207.227 (0) finding files: uploads: skipping: this is the uploads directory
+0207.228 (0) finding files: upgrade: skipping: excluded by options
+0207.230 (0) finding files: languages: adding to list (3)
+0207.232 (0) finding files: ngg: adding to list (4)
+0207.234 (0) finding files: gallery: adding to list (5)
+0207.236 (0) finding files: cache: skipping: excluded by options
+0207.238 (0) finding files: upgrade-temp-backup: adding to list (6)
+0207.239 (0) finding files: updraft: skipping: this is the updraft directory
+0207.268 (0) Total entities for the zip file: 4 directories, 2 files (0 skipped as non-modified), 0 MB
+0207.289 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-others.zip.tmp: size is now: 0.00 MB
+0207.293 (0) Creating zip file manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-others.zip.list-temp.tmp)
+0207.295 (0) Successfully created zip file manifest (size: 59)
+0207.305 (0) Created others zip (0) - 1.2 KB in 0.1 s (18.9 KB/s) (sha1: 070af57b3692d8ea63bff4cfb9dc38e4a288626f, sha256: 02ae68d5ccb0a254b06f3acef09a166ad05879b1e7b29318d8d27594cf2390e6)
+0207.311 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0207.313 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-da5542ebb4b1aa32e660f0e586c00459)
+0207.608 (0) Google Drive: quota usage: used=1466782.7 MB, total=2097152 MB, available=630369.3 MB
+0207.611 (0) Google Drive: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-others.zip: Attempting to upload to Google Drive (into folder id: 1jDG7DogKTiX0V52eklBKMoyzCHIKw5-c)
+0209.339 (0) Googledrive chunked upload: 100 % uploaded
+0209.346 (0) Google Drive: OK: Archive backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-others.zip uploaded in 1.73 seconds
+0209.347 (0) Recording as successfully uploaded: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-others.zip
+0209.351 (0) Deleting local file: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-others.zip: OK
+0209.365 (0) Saving backup status to database (elements: 11)
+0209.409 (0) Beginning creation of database dump (WordPress DB)
+0209.413 (0) Couldn't get the sql_mode value (N;); will not attempt any adjustment
+0209.417 (0) Testing potential mysqldump binary: /usr/bin/mysqldump
+0209.434 (0) Output: /*M!999999\- enable the sandbox mode */ \n/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;\n/*!40103 SET TIME_ZONE='+00:00' */;\n/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;\n/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;\n/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;\n/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;\nDROP TABLE IF EXISTS `dgrAvknOoptions`;\n/*!40101 SET @saved_cs_client     = @@character_set_client */;\n/* (truncated - 1530 bytes total)
+0209.436 (0) Working binary mysqldump found: /usr/bin/mysqldump
+0209.452 (0) Table dgrAvknOoptions: Total expected rows (via COUNT): 360
+0209.453 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0209.484 (0) Table dgrAvknOoptions: Rows added in this batch (next record: 308984): 356 (uncompressed bytes in this segment=916019) in 0.04 seconds
+0209.494 (0) Table dgrAvknOoptions: finishing file(s) (2, 160.5 KB)
+0209.500 (0) Table dgrAvknOusers: Total expected rows (via COUNT): 1
+0209.502 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0209.507 (0) Table dgrAvknOusers: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1240) in 0.01 seconds
+0209.513 (0) Table dgrAvknOusers: finishing file(s) (2, 0.6 KB)
+0209.522 (0) Table dgrAvknOusermeta: Total expected rows (via COUNT): 26
+0209.523 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0209.528 (0) Table dgrAvknOusermeta: Rows added in this batch (next record: 27): 26 (uncompressed bytes in this segment=2935) in 0.01 seconds
+0209.540 (0) Table dgrAvknOusermeta: finishing file(s) (2, 1.4 KB)
+0209.548 (0) Table dgrAvknOactionscheduler_actions: Total expected rows (via COUNT): 176
+0209.549 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0209.556 (0) Table dgrAvknOactionscheduler_actions: Rows added in this batch (next record: 100065879): 176 (uncompressed bytes in this segment=81292) in 0.01 seconds
+0209.565 (0) Table dgrAvknOactionscheduler_actions: finishing file(s) (2, 6.1 KB)
+0209.570 (0) Table dgrAvknOactionscheduler_claims: Total expected rows (via COUNT): 0
+0209.575 (0) Table dgrAvknOactionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=658) in 0.01 seconds
+0209.583 (0) Table dgrAvknOactionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0209.588 (0) Table dgrAvknOactionscheduler_groups: Total expected rows (via COUNT): 4
+0209.590 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0209.595 (0) Table dgrAvknOactionscheduler_groups: Rows added in this batch (next record: 4): 4 (uncompressed bytes in this segment=748) in 0.01 seconds
+0209.601 (0) Table dgrAvknOactionscheduler_groups: finishing file(s) (2, 0.4 KB)
+0209.606 (0) Table dgrAvknOactionscheduler_logs: Total expected rows (via COUNT): 504
+0209.614 (0) Table dgrAvknOactionscheduler_logs: Rows added in this batch (next record: 194403): 504 (uncompressed bytes in this segment=48431) in 0.01 seconds
+0209.620 (0) Table dgrAvknOactionscheduler_logs: finishing file(s) (2, 4.9 KB)
+0209.629 (0) Table dgrAvknOcommentmeta: Total expected rows (via COUNT): 0
+0209.633 (0) Table dgrAvknOcommentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=683) in 0.01 seconds
+0209.640 (0) Table dgrAvknOcommentmeta: finishing file(s) (2, 0.4 KB)
+0209.646 (0) Table dgrAvknOcomments: Total expected rows (via COUNT): 7
+0209.647 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0209.650 (0) Table dgrAvknOcomments: Rows added in this batch (next record: 259): 7 (uncompressed bytes in this segment=7137) in 0.01 seconds
+0209.656 (0) Table dgrAvknOcomments: finishing file(s) (2, 2.4 KB)
+0209.660 (0) Table dgrAvknOlinks: Total expected rows (via COUNT): 0
+0209.664 (0) Table dgrAvknOlinks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1057) in 0.00 seconds
+0209.669 (0) Table dgrAvknOlinks: finishing file(s) (2, 0.5 KB)
+0209.678 (0) Table dgrAvknOpostmeta: Total expected rows (approximate): 3308
+0209.711 (0) Table dgrAvknOpostmeta: Rows added in this batch (next record: 6489): 3253 (uncompressed bytes in this segment=1153239) in 0.04 seconds
+0209.719 (0) Table dgrAvknOpostmeta: finishing file(s) (2, 82.9 KB)
+0209.728 (0) Table dgrAvknOposts: Total expected rows (approximate): 1051
+0209.814 (0) Table dgrAvknOposts: Rows added in this batch (next record: 100001084): 1005 (uncompressed bytes in this segment=3523089) in 0.09 seconds
+0209.823 (0) Table dgrAvknOposts: finishing file(s) (2, 352.3 KB)
+0209.828 (0) Table dgrAvknOterm_relationships: Total expected rows (approximate): 24
+0209.833 (0) Table dgrAvknOterm_relationships: Rows added in this batch (next record: 100000): 24 (uncompressed bytes in this segment=1175) in 0.01 seconds
+0209.839 (0) Table dgrAvknOterm_relationships: finishing file(s) (2, 0.5 KB)
+0209.846 (0) Table dgrAvknOterm_taxonomy: Total expected rows (via COUNT): 21
+0209.848 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0209.852 (0) Table dgrAvknOterm_taxonomy: Rows added in this batch (next record: 26): 21 (uncompressed bytes in this segment=1690) in 0.01 seconds
+0209.859 (0) Table dgrAvknOterm_taxonomy: finishing file(s) (2, 0.6 KB)
+0209.867 (0) Table dgrAvknOtermmeta: Total expected rows (via COUNT): 0
+0209.870 (0) Table dgrAvknOtermmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=637) in 0.01 seconds
+0209.878 (0) Table dgrAvknOtermmeta: finishing file(s) (2, 0.4 KB)
+0209.885 (0) Table dgrAvknOterms: Total expected rows (via COUNT): 21
+0209.886 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0209.891 (0) Table dgrAvknOterms: Rows added in this batch (next record: 26): 21 (uncompressed bytes in this segment=1454) in 0.01 seconds
+0209.897 (0) Table dgrAvknOterms: finishing file(s) (2, 0.7 KB)
+0209.904 (0) Table dgrAvknOaioseo_cache: Total expected rows (via COUNT): 16
+0209.906 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0209.909 (0) Table dgrAvknOaioseo_cache: Rows added in this batch (next record: 270): 16 (uncompressed bytes in this segment=25846) in 0.01 seconds
+0209.918 (0) Table dgrAvknOaioseo_cache: finishing file(s) (2, 6.4 KB)
+0209.923 (0) Table dgrAvknOaioseo_crawl_cleanup_blocked_args: Total expected rows (via COUNT): 0
+0209.927 (0) Table dgrAvknOaioseo_crawl_cleanup_blocked_args: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=977) in 0.01 seconds
+0209.933 (0) Table dgrAvknOaioseo_crawl_cleanup_blocked_args: finishing file(s) (2, 0.4 KB)
+0209.939 (0) Table dgrAvknOaioseo_crawl_cleanup_logs: Total expected rows (via COUNT): 0
+0209.940 (0) Table dgrAvknOaioseo_crawl_cleanup_logs: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=800) in 0.00 seconds
+0209.946 (0) Table dgrAvknOaioseo_crawl_cleanup_logs: finishing file(s) (2, 0.4 KB)
+0209.955 (0) Table dgrAvknOaioseo_notifications: Total expected rows (via COUNT): 53
+0209.957 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0209.978 (0) Table dgrAvknOaioseo_notifications: Rows added in this batch (next record: 53): 53 (uncompressed bytes in this segment=305257) in 0.03 seconds
+0209.986 (0) Table dgrAvknOaioseo_notifications: finishing file(s) (2, 205.3 KB)
+0209.996 (0) Table dgrAvknOaioseo_posts: Total expected rows (via COUNT): 828
+0210.028 (0) Table dgrAvknOaioseo_posts: Rows added in this batch (next record: 828): 828 (uncompressed bytes in this segment=747631) in 0.04 seconds
+0210.038 (0) Table dgrAvknOaioseo_posts: finishing file(s) (2, 27.1 KB)
+0210.050 (0) Table dgrAvknOaioseo_seo_analyzer_results: Total expected rows (via COUNT): 0
+0210.051 (0) Table dgrAvknOaioseo_seo_analyzer_results: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=790) in 0.00 seconds
+0210.059 (0) Table dgrAvknOaioseo_seo_analyzer_results: finishing file(s) (2, 0.4 KB)
+0210.066 (0) Table dgrAvknOaioseo_writing_assistant_keywords: Total expected rows (via COUNT): 0
+0210.069 (0) Table dgrAvknOaioseo_writing_assistant_keywords: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1112) in 0.00 seconds
+0210.077 (0) Table dgrAvknOaioseo_writing_assistant_keywords: finishing file(s) (2, 0.5 KB)
+0210.085 (0) Table dgrAvknOaioseo_writing_assistant_posts: Total expected rows (via COUNT): 0
+0210.088 (0) Table dgrAvknOaioseo_writing_assistant_posts: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1012) in 0.00 seconds
+0210.093 (0) Table dgrAvknOaioseo_writing_assistant_posts: finishing file(s) (2, 0.4 KB)
+0210.099 (0) Table dgrAvknOcheck_email_log: Total expected rows (via COUNT): 0
+0210.102 (0) Table dgrAvknOcheck_email_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=886) in 0.00 seconds
+0210.107 (0) Table dgrAvknOcheck_email_log: finishing file(s) (2, 0.4 KB)
+0210.116 (0) Table dgrAvknOcky_banners: Total expected rows (via COUNT): 2
+0210.117 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0210.122 (0) Table dgrAvknOcky_banners: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=20137) in 0.01 seconds
+0210.130 (0) Table dgrAvknOcky_banners: finishing file(s) (2, 2.9 KB)
+0210.139 (0) Table dgrAvknOcky_cookie_categories: Total expected rows (via COUNT): 5
+0210.141 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0210.143 (0) Table dgrAvknOcky_cookie_categories: Rows added in this batch (next record: 5): 5 (uncompressed bytes in this segment=2654) in 0.01 seconds
+0210.150 (0) Table dgrAvknOcky_cookie_categories: finishing file(s) (2, 1 KB)
+0210.159 (0) Table dgrAvknOcky_cookies: Total expected rows (via COUNT): 0
+0210.163 (0) Table dgrAvknOcky_cookies: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=989) in 0.01 seconds
+0210.175 (0) Table dgrAvknOcky_cookies: finishing file(s) (2, 0.5 KB)
+0210.186 (0) Table dgrAvknOrevslider_css: Total expected rows (via COUNT): 109
+0210.188 (0) Table is relatively small; fetch_rows will thus be: 200 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0210.193 (0) Table dgrAvknOrevslider_css: Rows added in this batch (next record: 109): 109 (uncompressed bytes in this segment=91651) in 0.01 seconds
+0210.201 (0) Table dgrAvknOrevslider_css: finishing file(s) (2, 4.9 KB)
+0210.205 (0) Table dgrAvknOrevslider_layer_animations: Total expected rows (via COUNT): 0
+0210.208 (0) Table dgrAvknOrevslider_layer_animations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=611) in 0.00 seconds
+0210.215 (0) Table dgrAvknOrevslider_layer_animations: finishing file(s) (2, 0.3 KB)
+0210.224 (0) Table dgrAvknOrevslider_navigations: Total expected rows (via COUNT): 0
+0210.227 (0) Table dgrAvknOrevslider_navigations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=656) in 0.01 seconds
+0210.235 (0) Table dgrAvknOrevslider_navigations: finishing file(s) (2, 0.4 KB)
+0210.250 (0) Table dgrAvknOrevslider_sliders: Total expected rows (via COUNT): 1
+0210.252 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0210.257 (0) Table dgrAvknOrevslider_sliders: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=12093) in 0.01 seconds
+0210.265 (0) Table dgrAvknOrevslider_sliders: finishing file(s) (2, 3.2 KB)
+0210.274 (0) Table dgrAvknOrevslider_slides: Total expected rows (via COUNT): 1
+0210.277 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0210.280 (0) Table dgrAvknOrevslider_slides: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=36609) in 0.01 seconds
+0210.295 (0) Table dgrAvknOrevslider_slides: finishing file(s) (2, 4 KB)
+0210.307 (0) Table dgrAvknOrevslider_static_slides: Total expected rows (via COUNT): 0
+0210.312 (0) Table dgrAvknOrevslider_static_slides: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=628) in 0.01 seconds
+0210.319 (0) Table dgrAvknOrevslider_static_slides: finishing file(s) (2, 0.3 KB)
+0210.330 (0) Table dgrAvknOwpforms_logs: Total expected rows (via COUNT): 22
+0210.332 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0210.337 (0) Table dgrAvknOwpforms_logs: Rows added in this batch (next record: 22): 22 (uncompressed bytes in this segment=3239) in 0.01 seconds
+0210.345 (0) Table dgrAvknOwpforms_logs: finishing file(s) (2, 0.8 KB)
+0210.352 (0) Table dgrAvknOwpforms_payment_meta: Total expected rows (via COUNT): 0
+0210.355 (0) Table dgrAvknOwpforms_payment_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=720) in 0.01 seconds
+0210.363 (0) Table dgrAvknOwpforms_payment_meta: finishing file(s) (2, 0.4 KB)
+0210.368 (0) Table dgrAvknOwpforms_payments: Total expected rows (via COUNT): 0
+0210.372 (0) Table dgrAvknOwpforms_payments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1680) in 0.00 seconds
+0210.378 (0) Table dgrAvknOwpforms_payments: finishing file(s) (2, 0.6 KB)
+0210.385 (0) Table dgrAvknOwpforms_tasks_meta: Total expected rows (via COUNT): 7
+0210.387 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0210.391 (0) Table dgrAvknOwpforms_tasks_meta: Rows added in this batch (next record: 16): 7 (uncompressed bytes in this segment=1177) in 0.01 seconds
+0210.398 (0) Table dgrAvknOwpforms_tasks_meta: finishing file(s) (2, 0.5 KB)
+0210.404 (0) Table dgrAvknOwpmailsmtp_debug_events: Total expected rows (via COUNT): 529
+0210.411 (0) Table dgrAvknOwpmailsmtp_debug_events: Rows added in this batch (next record: 529): 529 (uncompressed bytes in this segment=152490) in 0.01 seconds
+0210.418 (0) Table dgrAvknOwpmailsmtp_debug_events: finishing file(s) (2, 5.8 KB)
+0210.428 (0) Table dgrAvknOwpmailsmtp_tasks_meta: Total expected rows (via COUNT): 1
+0210.430 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0210.436 (0) Table dgrAvknOwpmailsmtp_tasks_meta: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=739) in 0.01 seconds
+0210.444 (0) Table dgrAvknOwpmailsmtp_tasks_meta: finishing file(s) (2, 0.4 KB)
+0210.449 (0) Table dgrAvknOwpsmtp_logs: Total expected rows (via COUNT): 5
+0210.451 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0210.453 (0) Table dgrAvknOwpsmtp_logs: Rows added in this batch (next record: 5): 5 (uncompressed bytes in this segment=1960) in 0.01 seconds
+0210.459 (0) Table dgrAvknOwpsmtp_logs: finishing file(s) (2, 0.7 KB)
+0210.461 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOoptions.table.tmpr308985.gz (1/41/fopen): adding to final database dump
+0210.464 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOoptions.table.gz (2/41/fopen): adding to final database dump
+0210.466 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOusers.table.tmpr2.gz (3/41/fopen): adding to final database dump
+0210.469 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOusers.table.gz (4/41/fopen): adding to final database dump
+0210.471 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOusermeta.table.tmpr28.gz (5/41/fopen): adding to final database dump
+0210.472 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOusermeta.table.gz (6/41/fopen): adding to final database dump
+0210.473 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOactionscheduler_actions.table.tmpr100065880.gz (7/41/fopen): adding to final database dump
+0210.475 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOactionscheduler_actions.table.gz (8/41/fopen): adding to final database dump
+0210.477 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOactionscheduler_claims.table.tmpr0.gz (9/41/fopen): adding to final database dump
+0210.478 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOactionscheduler_claims.table.gz (10/41/fopen): adding to final database dump
+0210.480 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOactionscheduler_groups.table.tmpr5.gz (11/41/fopen): adding to final database dump
+0210.482 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOactionscheduler_groups.table.gz (12/41/fopen): adding to final database dump
+0210.484 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOactionscheduler_logs.table.tmpr194404.gz (13/41/fopen): adding to final database dump
+0210.488 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOactionscheduler_logs.table.gz (14/41/fopen): adding to final database dump
+0210.490 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcommentmeta.table.tmpr0.gz (15/41/fopen): adding to final database dump
+0210.492 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcommentmeta.table.gz (16/41/fopen): adding to final database dump
+0210.493 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcomments.table.tmpr260.gz (17/41/fopen): adding to final database dump
+0210.494 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcomments.table.gz (18/41/fopen): adding to final database dump
+0210.496 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOlinks.table.tmpr0.gz (19/41/fopen): adding to final database dump
+0210.497 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOlinks.table.gz (20/41/fopen): adding to final database dump
+0210.498 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOpostmeta.table.tmpr6490.gz (21/41/fopen): adding to final database dump
+0210.501 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOpostmeta.table.gz (22/41/fopen): adding to final database dump
+0210.503 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOposts.table.tmpr100001085.gz (23/41/fopen): adding to final database dump
+0210.510 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOposts.table.gz (24/41/fopen): adding to final database dump
+0210.511 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOterm_relationships.table.tmpr100001.gz (25/41/fopen): adding to final database dump
+0210.513 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOterm_relationships.table.gz (26/41/fopen): adding to final database dump
+0210.514 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOterm_taxonomy.table.tmpr27.gz (27/41/fopen): adding to final database dump
+0210.516 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOterm_taxonomy.table.gz (28/41/fopen): adding to final database dump
+0210.517 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOtermmeta.table.tmpr0.gz (29/41/fopen): adding to final database dump
+0210.519 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOtermmeta.table.gz (30/41/fopen): adding to final database dump
+0210.520 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOterms.table.tmpr27.gz (31/41/fopen): adding to final database dump
+0210.522 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOterms.table.gz (32/41/fopen): adding to final database dump
+0210.524 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_cache.table.tmpr271.gz (33/41/fopen): adding to final database dump
+0210.525 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_cache.table.gz (34/41/fopen): adding to final database dump
+0210.526 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_crawl_cleanup_blocked_args.table.tmpr0.gz (35/41/fopen): adding to final database dump
+0210.528 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_crawl_cleanup_blocked_args.table.gz (36/41/fopen): adding to final database dump
+0210.529 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_crawl_cleanup_logs.table.tmpr0.gz (37/41/fopen): adding to final database dump
+0210.531 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_crawl_cleanup_logs.table.gz (38/41/fopen): adding to final database dump
+0210.532 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_notifications.table.tmpr54.gz (39/41/fopen): adding to final database dump
+0210.536 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_notifications.table.gz (40/41/fopen): adding to final database dump
+0210.538 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_posts.table.tmpr829.gz (41/41/fopen): adding to final database dump
+0210.541 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_posts.table.gz (42/41/fopen): adding to final database dump
+0210.542 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_seo_analyzer_results.table.tmpr0.gz (43/41/fopen): adding to final database dump
+0210.544 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_seo_analyzer_results.table.gz (44/41/fopen): adding to final database dump
+0210.545 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_writing_assistant_keywords.table.tmpr0.gz (45/41/fopen): adding to final database dump
+0210.546 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_writing_assistant_keywords.table.gz (46/41/fopen): adding to final database dump
+0210.548 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_writing_assistant_posts.table.tmpr0.gz (47/41/fopen): adding to final database dump
+0210.549 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOaioseo_writing_assistant_posts.table.gz (48/41/fopen): adding to final database dump
+0210.550 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcheck_email_log.table.tmpr0.gz (49/41/fopen): adding to final database dump
+0210.551 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcheck_email_log.table.gz (50/41/fopen): adding to final database dump
+0210.553 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcky_banners.table.tmpr3.gz (51/41/fopen): adding to final database dump
+0210.554 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcky_banners.table.gz (52/41/fopen): adding to final database dump
+0210.555 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcky_cookie_categories.table.tmpr6.gz (53/41/fopen): adding to final database dump
+0210.556 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcky_cookie_categories.table.gz (54/41/fopen): adding to final database dump
+0210.558 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcky_cookies.table.tmpr0.gz (55/41/fopen): adding to final database dump
+0210.559 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOcky_cookies.table.gz (56/41/fopen): adding to final database dump
+0210.560 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_css.table.tmpr110.gz (57/41/fopen): adding to final database dump
+0210.562 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_css.table.gz (58/41/fopen): adding to final database dump
+0210.563 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_layer_animations.table.tmpr0.gz (59/41/fopen): adding to final database dump
+0210.566 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_layer_animations.table.gz (60/41/fopen): adding to final database dump
+0210.568 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_navigations.table.tmpr0.gz (61/41/fopen): adding to final database dump
+0210.570 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_navigations.table.gz (62/41/fopen): adding to final database dump
+0210.571 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_sliders.table.tmpr2.gz (63/41/fopen): adding to final database dump
+0210.574 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_sliders.table.gz (64/41/fopen): adding to final database dump
+0210.576 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_slides.table.tmpr2.gz (65/41/fopen): adding to final database dump
+0210.581 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_slides.table.gz (66/41/fopen): adding to final database dump
+0210.583 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_static_slides.table.tmpr0.gz (67/41/fopen): adding to final database dump
+0210.584 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOrevslider_static_slides.table.gz (68/41/fopen): adding to final database dump
+0210.586 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpforms_logs.table.tmpr23.gz (69/41/fopen): adding to final database dump
+0210.588 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpforms_logs.table.gz (70/41/fopen): adding to final database dump
+0210.589 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpforms_payment_meta.table.tmpr0.gz (71/41/fopen): adding to final database dump
+0210.591 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpforms_payment_meta.table.gz (72/41/fopen): adding to final database dump
+0210.592 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpforms_payments.table.tmpr0.gz (73/41/fopen): adding to final database dump
+0210.594 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpforms_payments.table.gz (74/41/fopen): adding to final database dump
+0210.595 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpforms_tasks_meta.table.tmpr17.gz (75/41/fopen): adding to final database dump
+0210.596 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpforms_tasks_meta.table.gz (76/41/fopen): adding to final database dump
+0210.597 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpmailsmtp_debug_events.table.tmpr530.gz (77/41/fopen): adding to final database dump
+0210.599 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpmailsmtp_debug_events.table.gz (78/41/fopen): adding to final database dump
+0210.600 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpmailsmtp_tasks_meta.table.tmpr2.gz (79/41/fopen): adding to final database dump
+0210.601 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpmailsmtp_tasks_meta.table.gz (80/41/fopen): adding to final database dump
+0210.603 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpsmtp_logs.table.tmpr6.gz (81/41/fopen): adding to final database dump
+0210.604 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db-table-dgrAvknOwpsmtp_logs.table.gz (82/41/fopen): adding to final database dump
+0210.608 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db.gz: finished writing out complete database file (883 KB)
+0210.686 (0) Total database tables backed up: 41 (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db.gz, size: 904289, sha1: 3bbe3d3dd5b0167683476233783c2ef81789920b, sha256: 8f87bf1975be89fea155c4ed4e8a39adaea6202cf6df6f66afcea7a54dd3f0d9)
+0210.707 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip: plugins: This file has already been successfully uploaded
+0210.709 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip: themes: This file has already been successfully uploaded
+0210.710 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip: uploads: This file has already been successfully uploaded
+0210.712 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip: uploads: This file has already been successfully uploaded
+0210.713 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-mu-plugins.zip: mu-plugins: This file has already been successfully uploaded
+0210.715 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-others.zip: others: This file has already been successfully uploaded
+0210.716 (0) backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db.gz: db: This file has not yet been successfully uploaded: will queue
+0210.717 (0) Saving backup history. Total backup size: 669.3 MB
+0210.727 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0210.733 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0210.734 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-da5542ebb4b1aa32e660f0e586c00459)
+0210.937 (0) Google Drive: quota usage: used=1466782.7 MB, total=2097152 MB, available=630369.3 MB
+0210.939 (0) Google Drive: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db.gz: Attempting to upload to Google Drive (into folder id: 1jDG7DogKTiX0V52eklBKMoyzCHIKw5-c)
+0213.093 (0) Googledrive chunked upload: 100 % uploaded
+0213.098 (0) Google Drive: OK: Archive backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db.gz uploaded in 2.16 seconds
+0213.100 (0) Recording as successfully uploaded: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db.gz
+0213.103 (0) Deleting local file: backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-db.gz: OK
+0213.106 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=30, retain_db=30
+0213.111 (0) Number of backup sets in history: 29; groups (db): 1
+0213.112 (0) Examining (for databases) backup set with group_id=0, nonce=87cc8e81ebf7, datestamp=1751529269 (Jul 03 2025 07:54:29)
+0213.114 (0) This backup set is the backup set just made, so will not be deleted.
+0213.114 (0) Examining (for databases) backup set with group_id=0, nonce=0eaa4c4ee26f, datestamp=1751443365 (Jul 02 2025 08:02:45)
+0213.114 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=87a35ad8c25a, datestamp=1751356470 (Jul 01 2025 07:54:30)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=743aa5b34de4, datestamp=1751270668 (Jun 30 2025 08:04:28)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=16afb4a2b153, datestamp=1751183729 (Jun 29 2025 07:55:29)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=6e1958664319, datestamp=1751097375 (Jun 28 2025 07:56:15)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=37b68606dc00, datestamp=1751010898 (Jun 27 2025 07:54:58)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=511d66761246, datestamp=1750924660 (Jun 26 2025 07:57:40)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=15bad375c50e, datestamp=1750838227 (Jun 25 2025 07:57:07)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=d46d58b685a5, datestamp=1750752373 (Jun 24 2025 08:06:13)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=178d96311788, datestamp=1750665355 (Jun 23 2025 07:55:55)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=5bed50b8b807, datestamp=1750578893 (Jun 22 2025 07:54:53)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=aed873a71e1a, datestamp=1750492664 (Jun 21 2025 07:57:44)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=239b6a18e43a, datestamp=1750406230 (Jun 20 2025 07:57:10)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=d9b44a370d9e, datestamp=1750319718 (Jun 19 2025 07:55:18)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=71162b809812, datestamp=1750234168 (Jun 18 2025 08:09:28)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=08fb3fe98a0e, datestamp=1750147165 (Jun 17 2025 07:59:25)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=5b997da06664, datestamp=1750061031 (Jun 16 2025 08:03:51)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=7168f85f3c91, datestamp=1749974295 (Jun 15 2025 07:58:15)
+0213.116 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.116 (0) Examining (for databases) backup set with group_id=0, nonce=89846c1bf2bb, datestamp=1749887994 (Jun 14 2025 07:59:54)
+0213.117 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.117 (0) Examining (for databases) backup set with group_id=0, nonce=fb30d1e54b76, datestamp=1749801278 (Jun 13 2025 07:54:38)
+0213.117 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.117 (0) Examining (for databases) backup set with group_id=0, nonce=d66b3ca6bd98, datestamp=1749714849 (Jun 12 2025 07:54:09)
+0213.117 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.117 (0) Examining (for databases) backup set with group_id=0, nonce=bf77cf98bac3, datestamp=1749629495 (Jun 11 2025 08:11:35)
+0213.117 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.117 (0) Examining (for databases) backup set with group_id=0, nonce=64c0e6d8250e, datestamp=1749542036 (Jun 10 2025 07:53:56)
+0213.117 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.117 (0) Examining (for databases) backup set with group_id=0, nonce=7e6be620de5e, datestamp=1749455658 (Jun 09 2025 07:54:18)
+0213.117 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.117 (0) Examining (for databases) backup set with group_id=0, nonce=3417fda9dd80, datestamp=1749369247 (Jun 08 2025 07:54:07)
+0213.117 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.117 (0) Examining (for databases) backup set with group_id=0, nonce=a1267cb5c651, datestamp=1749285066 (Jun 07 2025 08:31:06)
+0213.117 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.117 (0) Examining (for databases) backup set with group_id=0, nonce=67068f88b8f0, datestamp=1749197015 (Jun 06 2025 08:03:35)
+0213.117 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.117 (0) Examining (for databases) backup set with group_id=0, nonce=79c6c01d6238, datestamp=1749153245 (Jun 05 2025 19:54:05)
+0213.117 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.117 (0) Number of backup sets in history: 29; groups (files): 1
+0213.119 (0) Examining (for files) backup set with nonce=87cc8e81ebf7, datestamp=1751529269 (Jul 03 2025 07:54:29)
+0213.119 (0) This backup set is the backup set just made, so will not be deleted.
+0213.121 (0) This backup set is the backup set just made, so will not be deleted.
+0213.121 (0) This backup set is the backup set just made, so will not be deleted.
+0213.121 (0) This backup set is the backup set just made, so will not be deleted.
+0213.121 (0) This backup set is the backup set just made, so will not be deleted.
+0213.121 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=0eaa4c4ee26f, datestamp=1751443365 (Jul 02 2025 08:02:45)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=87a35ad8c25a, datestamp=1751356470 (Jul 01 2025 07:54:30)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=743aa5b34de4, datestamp=1751270668 (Jun 30 2025 08:04:28)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=16afb4a2b153, datestamp=1751183729 (Jun 29 2025 07:55:29)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=6e1958664319, datestamp=1751097375 (Jun 28 2025 07:56:15)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=37b68606dc00, datestamp=1751010898 (Jun 27 2025 07:54:58)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=511d66761246, datestamp=1750924660 (Jun 26 2025 07:57:40)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=15bad375c50e, datestamp=1750838227 (Jun 25 2025 07:57:07)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=d46d58b685a5, datestamp=1750752373 (Jun 24 2025 08:06:13)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=178d96311788, datestamp=1750665355 (Jun 23 2025 07:55:55)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=5bed50b8b807, datestamp=1750578893 (Jun 22 2025 07:54:53)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=aed873a71e1a, datestamp=1750492664 (Jun 21 2025 07:57:44)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=239b6a18e43a, datestamp=1750406230 (Jun 20 2025 07:57:10)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=d9b44a370d9e, datestamp=1750319718 (Jun 19 2025 07:55:18)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=71162b809812, datestamp=1750234168 (Jun 18 2025 08:09:28)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=08fb3fe98a0e, datestamp=1750147165 (Jun 17 2025 07:59:25)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=5b997da06664, datestamp=1750061031 (Jun 16 2025 08:03:51)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=7168f85f3c91, datestamp=1749974295 (Jun 15 2025 07:58:15)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=89846c1bf2bb, datestamp=1749887994 (Jun 14 2025 07:59:54)
+0213.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.123 (0) Examining (for files) backup set with nonce=fb30d1e54b76, datestamp=1749801278 (Jun 13 2025 07:54:38)
+0213.124 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.124 (0) Examining (for files) backup set with nonce=d66b3ca6bd98, datestamp=1749714849 (Jun 12 2025 07:54:09)
+0213.124 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.124 (0) Examining (for files) backup set with nonce=bf77cf98bac3, datestamp=1749629495 (Jun 11 2025 08:11:35)
+0213.124 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.124 (0) Examining (for files) backup set with nonce=64c0e6d8250e, datestamp=1749542036 (Jun 10 2025 07:53:56)
+0213.124 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.124 (0) Examining (for files) backup set with nonce=7e6be620de5e, datestamp=1749455658 (Jun 09 2025 07:54:18)
+0213.124 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.124 (0) Examining (for files) backup set with nonce=3417fda9dd80, datestamp=1749369247 (Jun 08 2025 07:54:07)
+0213.124 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.124 (0) Examining (for files) backup set with nonce=a1267cb5c651, datestamp=1749285066 (Jun 07 2025 08:31:06)
+0213.124 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.124 (0) Examining (for files) backup set with nonce=67068f88b8f0, datestamp=1749197015 (Jun 06 2025 08:03:35)
+0213.124 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.124 (0) Examining (for files) backup set with nonce=79c6c01d6238, datestamp=1749153245 (Jun 05 2025 19:54:05)
+0213.124 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0213.124 (0) Retain: saving new backup history (sets now: 29) and finishing retain operation
+0213.129 (0) Resume backup (87cc8e81ebf7, 0): finish run
+0213.135 (0) Decremented the semaphore (fd) by 1
+0213.139 (0) Semaphore (fd) unlocked
+0213.141 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0213.147 (0) Deleting zip manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-plugins.zip.list.tmp)
+0213.149 (0) Deleting zip manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-themes.zip.list.tmp)
+0213.151 (0) Deleting zip manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads.zip.list.tmp)
+0213.153 (0) Deleting zip manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-uploads2.zip.list.tmp)
+0213.155 (0) Deleting zip manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-mu-plugins.zip.list.tmp)
+0213.156 (0) Deleting zip manifest (backup_2025-07-03-0754_Clearview_Memorials_87cc8e81ebf7-others.zip.list.tmp)
+0213.158 (0) Fetching RSS news feed
+0213.840 (0) Fetched RSS news feed; result is a: SimplePie\SimplePie
+0213.991 (0) Sending email ('Files and database (Full backup)') report (attachments: 0, size: 0 KB) to: shawn...
+0214.471 (0) The backup succeeded and is now complete

@@ -1,0 +1,249 @@
+/*
+
+    The following CSS codes are created by the YellowPencil plugin.
+    https://yellowpencil.waspthemes.com/
+
+
+    T A B L E   O F   C O N T E N T S
+    ........................................................................
+
+    01. Global Styles
+    02. "Upright Memorials" Portfolio
+    03. "Military" Portfolio
+    04. "Flat Markers" Portfolio
+    05. "Slant Markers" Portfolio
+    06. "Benches" Portfolio
+    07. "Bevel Markers" Portfolio
+    08. "Home" Page
+    09. "Products" Page
+
+*/
+
+
+
+/*-----------------------------------------------*/
+/*  Global Styles                                */
+/*-----------------------------------------------*/
+body .navbar-social a i{
+	left:-26px;
+	position:relative;
+	top:13px;
+	-webkit-transform:translatex(-144px) translatey(5px);	-ms-transform:translatex(-144px) translatey(5px);	transform:translatex(-144px) translatey(5px);
+}
+
+body div .scroll-change .navbar .navbar-mini .container .navbar-left span a{
+	font-size:14px !important;
+}
+
+body .navbar-left span a{
+	font-weight:400;
+}
+
+body .scroll-change .navbar-mini .container{
+	min-height:40px;
+}
+
+body .navbar-mini .navbar-left{
+	font-weight:400;
+	font-size:14px;
+	-webkit-transform:translatex(165px) translatey(6px);	-ms-transform:translatex(165px) translatey(6px);	transform:translatex(165px) translatey(6px);
+}
+
+body .scroll-change .navbar .navbar-collapse{
+	-webkit-transform:translatex(0px) translatey(0px);	-ms-transform:translatex(0px) translatey(0px);	transform:translatex(0px) translatey(0px);
+}
+
+body .scroll-change .navbar .navbar-header{
+	min-height:88px;
+}
+
+body .scroll-change .navbar-header a{
+	padding-bottom:0px;
+}
+
+body .social-group a i{
+	-webkit-transform:translatex(-138px) translatey(23px);	-ms-transform:translatex(-138px) translatey(23px);	transform:translatex(-138px) translatey(23px);
+	min-height:35px;
+}
+
+body #main-menu li a{
+	font-size:18px !important;
+}
+
+@media (min-width:993px){
+
+	body .navbar-mini .navbar-left{
+	display:inline-block;
+}
+
+body .scroll-change .navbar-header a{
+	margin-right:4px;
+	}
+
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Upright Memorials" Portfolio                */
+/*-----------------------------------------------*/
+body.postid-1001553 .hc_social_share_buttons_cnt a i{
+	display:none !important;
+}
+
+body.postid-1001553 #column_iZBFj .hc_social_share_buttons_cnt .text-left{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Military" Portfolio                         */
+/*-----------------------------------------------*/
+body.postid-100000223 .hc_social_share_buttons_cnt a i{
+	display:none !important;
+}
+
+body.postid-100000223 #column_iZBFj .hc_social_share_buttons_cnt .text-left{
+	display:none;
+}
+
+body.postid-100000223 .porfolio-bar a i{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Flat Markers" Portfolio                     */
+/*-----------------------------------------------*/
+body.postid-100000229 .hc_social_share_buttons_cnt a i{
+	display:none !important;
+}
+
+body.postid-100000229 #column_iZBFj .hc_social_share_buttons_cnt .text-left{
+	display:none;
+}
+
+body.postid-100000229 .porfolio-bar a i{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Slant Markers" Portfolio                    */
+/*-----------------------------------------------*/
+body.postid-1001531 .hc_social_share_buttons_cnt a i{
+	display:none !important;
+}
+
+body.postid-1001531 #column_iZBFj .hc_social_share_buttons_cnt .text-left{
+	display:none;
+}
+
+body.postid-1001531 .porfolio-bar a i{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Benches" Portfolio                          */
+/*-----------------------------------------------*/
+body.postid-1001603 .hc_social_share_buttons_cnt a i{
+	display:none !important;
+}
+
+body.postid-1001603 #column_iZBFj .hc_social_share_buttons_cnt .text-left{
+	display:none;
+}
+
+body.postid-1001603 .porfolio-bar a i{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Bevel Markers" Portfolio                    */
+/*-----------------------------------------------*/
+body.postid-1001515 .hc_social_share_buttons_cnt a i{
+	display:none !important;
+}
+
+body.postid-1001515 #column_iZBFj .hc_social_share_buttons_cnt .text-left{
+	display:none;
+}
+
+body.postid-1001515 .porfolio-bar a i{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Home" Page                                  */
+/*-----------------------------------------------*/
+body.page-id-1001189 .scroll-change .navbar-mini .container{
+	min-height:34px;
+	display:inline-block;
+	-webkit-transform:translatex(0px) translatey(0px) !important;	-ms-transform:translatex(0px) translatey(0px) !important;	transform:translatex(0px) translatey(0px) !important;
+	margin-bottom:4px;
+}
+
+body.page-id-1001189 .scroll-change .navbar .navbar-collapse{
+	font-size:14px;
+	-webkit-transform:translatex(0px) translatey(0px);	-ms-transform:translatex(0px) translatey(0px);	transform:translatex(0px) translatey(0px);
+}
+
+body.page-id-1001189 #section_WESpy .hc_column_cnt h1{
+	font-size:44px;
+}
+
+body.page-id-1001189 #nfFcl h3{
+	font-size:27px;
+	font-weight:500;
+}
+
+body.page-id-1001189 #column_IwzXC h4{
+	font-weight:500;
+}
+
+body.page-id-1001189 #pNGRc{
+	font-weight:500;
+}
+
+body.page-id-1001189 .navbar-left span a{
+	font-size:13px !important;
+}
+
+body.page-id-1001189 .navbar-collapse .navbar-right .navbar-social{
+	left:-183px;
+}
+
+body.page-id-1001189 #main-menu li a{
+	right:-51px;
+	left:0px;
+}
+
+body.page-id-1001189 .navbar-social a i{
+	position:relative;
+	top:9px;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Products" Page                              */
+/*-----------------------------------------------*/
+body.page-id-1001454 .navbar-left span a{
+	font-weight:500;
+	font-size:14px !important;
+}
+
+body.page-id-1001454 .scroll-change .navbar-mini .container{
+	min-height:33px;
+	display:inline-block;
+	-webkit-transform:translatex(0px) translatey(0px) !important;	-ms-transform:translatex(0px) translatey(0px) !important;	transform:translatex(0px) translatey(0px) !important;
+}
