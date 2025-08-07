@@ -603,33 +603,33 @@ function hc_get_shop_menu() {
 function hc_get_now($arr,$key,$default = "") {
     $result = "";
     if (is_string($key)) {
-        if(isset($arr[$key])) $result = $arr[$key];
-        else $result = $default;
+        $result = $default;
+        if(isset($arr[$key])){
+            $result = $arr[$key];
+        }
     } else {
         $count = count($key);
+        $result = $default;
         if ($count == 1) {
             if(isset($arr[$key[0]])) $result = $arr[$key[0]];
-            else $result = $default;
         }
         if ($count == 2) {
             if(isset($arr[$key[0]][$key[1]])) $result = $arr[$key[0]][$key[1]];
-            else $result = $default;
         }
         if ($count == 3) {
             if(isset($arr[$key[0]][$key[1]][$key[2]])) $result = $arr[$key[0]][$key[1]][$key[2]];
-            else $result = $default;
         }
         if ($count == 4) {
             if(isset($arr[$key[0]][$key[1]][$key[2]][$key[3]])) $result = $arr[$key[0]][$key[1]][$key[2]][$key[3]];
-            else $result = $default;
         }
         if ($count == 5) {
             if(isset($arr[$key[0]][$key[1]][$key[2]][$key[3]][$key[4]])) $result = $arr[$key[0]][$key[1]][$key[2]][$key[3]][$key[4]];
-            else $result = $default;
         }
     }
-    if ($result == "") return $default;
-    else return hc_json($result);
+    if (empty($result)){
+        return $default;
+    }
+    return hc_json($result);
 }
 function hc_get_fonts_url($url_attr) {
     $font_url = '';
@@ -654,8 +654,11 @@ function hc_get_pages_list($selected_id = "") {
 </select>
 <?php
 }
-function hc_json($content) { 
-    return str_replace(array('\"', '\\\\',"\'"), array('"', '\\',"'"), $content); 
+function hc_json($content) {
+    if (is_array($content)) {
+        return $content;
+    }
+    return str_replace(array('\"', '\\\\',"\'"), array('"', '\\',"'"), $content);
 } 
 
 //AJAX

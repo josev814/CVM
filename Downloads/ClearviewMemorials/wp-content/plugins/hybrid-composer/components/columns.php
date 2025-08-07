@@ -14,16 +14,25 @@ function hc_include_hc_column(&$Y_NOW,$EXTRA = array()) {
                                                                      ?>"
     style="<?php  echo esc_attr($Y_NOW["custom_css_styles"]); ?>" <?php hc_get_scroll_animation($Y_NOW["animation"],$Y_NOW["animation_time"],$Y_NOW["timeline_animation"],$Y_NOW["timeline_delay"],$Y_NOW["timeline_order"],(in_array("fullpage", $EXTRA) ? "fullpage":"")) ?>>
     <?php
-    $isRow = false;
     $CURRENT_COLUMN = hc_get_now($Y_NOW, "main_content", array()); //gutenberg
     echo '<div class="row">';
     for ($i = 0; $i < count($CURRENT_COLUMN); $i++) {
-        if (hc_true($Y_NOW["timeline_animation"])) array_push($EXTRA, "timeline");
-        else $EXTRA = array_diff($EXTRA,array("timeline"));
-        if (isset($CURRENT_COLUMN[$i]["component"]) && $CURRENT_COLUMN[$i]["component"] == "hc_column") $isRow = true; else $isRow = false;
-        if (!$isRow) echo '<div class="col-md-12 ' . esc_attr($CURRENT_COLUMN[$i]['component']) . '_cnt">';
+        if (hc_true($Y_NOW["timeline_animation"])){
+            array_push($EXTRA, "timeline");
+        } else {
+            $EXTRA = array_diff($EXTRA,array("timeline"));
+        }
+        $isRow = false;
+        if (isset($CURRENT_COLUMN[$i]["component"]) && $CURRENT_COLUMN[$i]["component"] == "hc_column"){
+            $isRow = true;
+        }
+        if (!$isRow) {
+            echo '<div class="col-md-12 ' . esc_attr($CURRENT_COLUMN[$i]['component']) . '_cnt">';
+        }
         hc_get_content_recursive($CURRENT_COLUMN[$i],$EXTRA);
-        if (!$isRow) echo '</div>';
+        if (!$isRow) {
+            echo '</div>';
+        }
     }
     echo "</div>";
     ?>
