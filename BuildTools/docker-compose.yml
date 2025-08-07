@@ -1,0 +1,57 @@
+name: clearview
+services:
+  clearview_db:
+    container_name: clearview_db
+    image: mariadb
+    env_file:
+      - .envvars
+    ports:
+      - "33061:3306"
+    restart: unless-stopped
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "3"
+    healthcheck:
+      test: ["CMD-SHELL", "mariadb -u $$MYSQL_USER -p$$MYSQL_PWD -h $$MYSQL_HOST" ]
+      interval: 1s
+      timeout: 2s
+      retries: 200
+    volumes:
+      - ./mysql:/docker-entrypoint-initdb.d
+      - type: volume
+        source: clearview_db
+        target: /var/lib/mysql
+        volume:
+          nocopy: true
+    networks:
+      - private
+  frontend:
+    container_name: clearview_php
+    image: clearview_php
+    build:
+      context: ../
+      dockerfile: ./Buildtools/app.dockerfile
+    env_file:
+      - .envvars
+    ports:
+      - "8801:80"
+    restart: unless-stopped
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "3"
+    volumes:
+      - ../Downloads/ClearviewMemorials:/homepages/40/d940559763/htdocs/clickandbuilds/ClearviewMemorials/
+    networks:
+      - public
+      - private
+    depends_on:
+      clearview_db:
+        condition: service_healthy
+networks:
+  public:
+  private:
+
+volumes:
+  clearview_db:
